@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<title>Sala 5 – Node.js & Express</title>
+
+<style>
+  body {
+    margin: 0;
+    height: 100vh;
+    background: radial-gradient(circle, #4c1d95, #000);
+    font-family: Arial, sans-serif;
+    color: #ede9fe;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+  }
+
+  .sala {
+    background: #4c1d95;
+    border: 2px solid #a78bfa;
+    border-radius: 12px;
+    padding: 30px;
+    width: 580px;
+    box-shadow: 0 0 25px #000;
+    overflow-y: auto;
+    max-height: 95vh;
+  }
+
+  h1 {
+    text-align: center;
+    color: #a78bfa;
+    margin-bottom: 5px;
+  }
+
+  h2 {
+    text-align: center;
+    font-weight: normal;
+    font-size: 1em;
+    color: #ddd6fe;
+    margin-bottom: 20px;
+  }
+
+  .objetivo {
+    background: #2e1065;
+    border-left: 4px solid #a78bfa;
+    padding: 10px;
+    margin-bottom: 20px;
+    font-size: 0.95em;
+  }
+
+  .prueba {
+    margin-bottom: 20px;
+    padding: 15px;
+    border: 1px solid #8b5cf6;
+    border-radius: 8px;
+    background: #2e1065;
+  }
+
+  .prueba strong {
+    color: #c4b5fd;
+  }
+
+  pre {
+    background: #020617;
+    padding: 10px;
+    border-radius: 6px;
+    color: #c4b5fd;
+    overflow-x: auto;
+    margin-top: 10px;
+  }
+
+  .pregunta {
+    margin-top: 10px;
+    font-weight: bold;
+  }
+
+  .candado {
+    margin-top: 30px;
+    text-align: center;
+  }
+
+  .candado h3 {
+    color: #a78bfa;
+    margin-bottom: 10px;
+  }
+</style>
+</head>
+
+<body>
+
+<div class="sala">
+
+  <h1>🖥️ SALA 5 – NODE.JS & EXPRESS</h1>
+  <h2>🧩 El Guardián del Backend</h2>
+
+  <div class="objetivo">
+    <strong>🎯 Objetivo:</strong><br>
+    Comprender el entorno Node.js, Express,
+    rutas, middleware y el flujo petición–respuesta.
+  </div>
+
+  <!-- PRUEBA 5.1 -->
+  <div class="prueba">
+    <strong>Prueba 5.1 – Entorno Node.js</strong>
+    <pre>
+y no es npm , jajajajaja
+    </pre>
+    <div class="pregunta">
+      ¿Cuántas letras tiene el comando que ejecuta un script en backend?
+    </div>
+  </div>
+
+  <!-- PRUEBA 5.2 -->
+  <div class="prueba">
+    <strong>Prueba 5.2 – npm</strong>
+    <pre>
+Investigar el significado de npm 
+    </pre>
+    <div class="pregunta">
+      ¿Cuántas palabras forman el significado de <strong>npm</strong>?
+    </div>
+  </div>
+
+  <!-- PRUEBA 5.3 -->
+  <div class="prueba">
+    <strong>Prueba 5.3 – Métodos HTTP</strong>
+    <pre>
+GET
+POSTMAN
+POST
+PUT
+REQUEST
+RETURN
+DELETE
+    </pre>
+    <div class="pregunta">
+      ¿Cuántos de estos métodos HTTP son considerados verbos http?
+    </div>
+  </div>
+
+  <!-- PRUEBA 5.4 -->
+  <div class="prueba">
+    <strong>Prueba 5.4 – Middleware</strong>
+    <pre>
+app.use((req, res, next) => {
+  console.log("Petición recibida");
+  next();
+});
+    </pre>
+    <div class="pregunta">
+      ¿Cuántos parámetros recibe un middleware de Express?
+    </div>
+  </div>
+
+  <!-- PRUEBA 5.5 -->
+  <div class="prueba">
+    <strong>Prueba 5.5 – Rutas</strong>
+    <pre>
+app.get("/")
+app.getById("/user/:id")
+app.post("/login")
+app.put("/user")
+app.delete("/user")
+app.postman("/data")
+    </pre>
+    <div class="pregunta">
+      ¿Cuántas rutas válidas diferentes hay definidas?
+    </div>
+  </div>
+
+  <!-- CANDADO -->
+  <div class="candado">
+    <h3>🔐 Candado Sala 5</h3>
+    <p>Introduce el código correcto para continuar</p>
+
+    <iframe
+      src="https://es.lockee.fr/o/paGeI0pF"
+      height="500"
+      width="350"
+      frameborder="0">
+    </iframe>
+  </div>
+
+</div>
+
+</body>
+</html>

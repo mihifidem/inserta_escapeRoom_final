@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<title>Escape Room Web – Acceso Principal</title>
+
+<style>
+  body {
+    margin: 0;
+    min-height: 100vh;
+    background: radial-gradient(circle, #020617, #000);
+    font-family: Arial, sans-serif;
+    color: #e5e7eb;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+  }
+
+  .panel {
+    width: 700px;
+    padding: 35px;
+    border-radius: 16px;
+    background: linear-gradient(
+      135deg,
+      #022c22,
+      #7c2d12,
+      #7f1d1d,
+      #4c1d95
+    );
+    box-shadow: 0 0 40px #000;
+  }
+
+  h1 {
+    text-align: center;
+    background: linear-gradient(
+      90deg,
+      #22c55e,
+      #fb923c,
+      #ef4444,
+      #a78bfa
+    );
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    margin-bottom: 10px;
+  }
+
+  h2 {
+    text-align: center;
+    font-weight: normal;
+    font-size: 1em;
+    margin-bottom: 25px;
+  }
+
+  .salas {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 15px;
+    margin-bottom: 30px;
+  }
+
+  a {
+    display: block;
+    padding: 15px;
+    text-align: center;
+    text-decoration: none;
+    font-weight: bold;
+    border-radius: 10px;
+    color: #020617;
+    transition: transform 0.2s, box-shadow 0.2s;
+  }
+
+  a:hover {
+    transform: scale(1.05);
+    box-shadow: 0 0 15px #000;
+  }
+
+  .s1 { background: #22c55e; }
+  .s2 { background: #86efac; }
+  .s3 { background: #fb923c; }
+  .s4 { background: #ef4444; }
+  .s5 { background: #a78bfa; }
+  .final { background: #22d3ee; grid-column: span 3; }
+
+  .instrucciones {
+    background: rgba(0,0,0,0.45);
+    padding: 20px;
+    border-radius: 12px;
+    margin-bottom: 30px;
+    line-height: 1.6;
+  }
+
+  .telefono {
+    text-align: center;
+    margin-top: 20px;
+  }
+
+  .telefono h3 {
+    background: linear-gradient(
+      90deg,
+      #22c55e,
+      #fb923c,
+      #ef4444,
+      #a78bfa
+    );
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    margin-bottom: 10px;
+  }
+</style>
+</head>
+
+<body>
+
+<div class="panel">
+
+  <h1>🧩 ESCAPE ROOM INSERTA by Mihifidem</h1>
+  <h2>El Sistema ha sido fragmentado. Solo dominando cada sala podrás restaurarlo.</h2>
+
+  <!-- ACCESO A SALAS -->
+  <div class="salas">
+    <a href="sala1.html" class="s1">🟢 Sala 1<br>HTML</a>
+    <a href="sala2.html" class="s2">🟢 Sala 2<br>HTML Avanzado</a>
+    <a href="sala3.html" class="s3">🟠 Sala 3<br>CSS3</a>
+    <a href="sala4.html" class="s4">🔴 Sala 4<br>JavaScript</a>
+    <a href="sala5.html" class="s5">🟣 Sala 5<br>Node & Express</a>
+    <a href="final.html" class="final">🌈 GRAN SALA FINAL<br>Núcleo del Sistema</a>
+  </div>
+
+  <!-- INSTRUCCIONES -->
+  <div class="instrucciones">
+    <strong>📜 INSTRUCCIONES FINALES:</strong><br><br>
+
+    Tras completar <strong>todas las salas</strong>, cada una te proporciona
+    un número resultado por prueba.<br><br>
+
+    🔢 De cada prueba debes usar <strong>solo las unidades</strong>
+    (el segundo dígito de cada resultado).<br><br>
+
+    ➕ Suma todas esas unidades obtenidas de:
+    Sala 1 · Sala 2 · Sala 3 · Sala 4 · Sala 5 · Sala Final.<br><br>
+
+    📞 El número de teléfono final:
+    <ul>
+      <li>Empieza por <strong>607</strong></li>
+      <li>El resto del número es el resultado de la suma</li>
+    </ul>
+
+    👉 Llama (simulación) para recibir las <strong>últimas instrucciones</strong>.
+  </div>
+
+  <!-- TELEFONO FINAL -->
+  <div class="telefono">
+    <h3>📞 Central de Comunicaciones</h3>
+
+    <iframe
+      src="https://es.lockee.fr/o/lb6Jp3Qy"
+      height="600"
+      width="350"
+      frameborder="0">
+    </iframe>
+  </div>
+
+</div>
+
+</body>
+</html>
+

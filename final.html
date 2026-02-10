@@ -1,0 +1,216 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<title>Sala Final – Núcleo del Sistema</title>
+
+<style>
+  body {
+    margin: 0;
+    height: 100vh;
+    background: radial-gradient(circle, #020617, #000);
+    font-family: Arial, sans-serif;
+    color: #e5e7eb;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+  }
+
+  .sala {
+    background: linear-gradient(
+      135deg,
+      #022c22,
+      #7c2d12,
+      #7f1d1d,
+      #4c1d95
+    );
+    border: 3px solid #22d3ee;
+    border-radius: 14px;
+    padding: 30px;
+    width: 620px;
+    box-shadow: 0 0 35px #000;
+    overflow-y: auto;
+    max-height: 95vh;
+  }
+
+  h1 {
+    text-align: center;
+    background: linear-gradient(
+      90deg,
+      #22c55e,
+      #fb923c,
+      #ef4444,
+      #a78bfa
+    );
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    margin-bottom: 5px;
+  }
+
+  h2 {
+    text-align: center;
+    font-weight: normal;
+    font-size: 1em;
+    color: #e5e7eb;
+    margin-bottom: 25px;
+  }
+
+  .prueba {
+    margin-bottom: 22px;
+    padding: 16px;
+    border-radius: 10px;
+    background: rgba(0,0,0,0.45);
+    border-left: 6px solid;
+  }
+
+  .html { border-color: #22c55e; }
+  .css  { border-color: #fb923c; }
+  .js   { border-color: #ef4444; }
+  .api  { border-color: #a78bfa; }
+  .flow { border-color: #22d3ee; }
+
+  .prueba strong {
+    display: block;
+    margin-bottom: 6px;
+  }
+
+  pre {
+    background: #020617;
+    padding: 10px;
+    border-radius: 6px;
+    overflow-x: auto;
+    margin-top: 10px;
+    font-size: 0.9em;
+  }
+
+  .pregunta {
+    margin-top: 10px;
+    font-weight: bold;
+  }
+
+  .candado {
+    margin-top: 30px;
+    text-align: center;
+  }
+
+  .candado h3 {
+    background: linear-gradient(
+      90deg,
+      #22c55e,
+      #fb923c,
+      #ef4444,
+      #a78bfa
+    );
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    margin-bottom: 10px;
+  }
+</style>
+</head>
+
+<body>
+
+<div class="sala">
+
+  <h1>🌈 SALA FINAL</h1>
+  <h2>🧩 El Núcleo del Sistema</h2>
+
+  <!-- PRUEBA FINAL 1 -->
+  <div class="prueba html">
+    <strong>🧩 PRUEBA FINAL 1 – ESTRUCTURA ROTA (HTML)</strong>
+    <pre>
+&lt;!DOCTYPE html&gt;
+&lt;html&gt;
+  &lt;head&gt;
+    &lt;title&gt;Panel&lt;/title&gt;
+  &lt;/head&gt;
+  &lt;body&gt;
+    &lt;h1&gt;Sistema activo
+    &lt;p&gt;Bienvenido al núcleo&lt;/p&gt;
+  &lt;/body&gt;
+&lt;/html&gt;
+    </pre>
+    <div class="pregunta">
+      ¿Cuántas etiquetas HTML están mal cerradas o incompletas?
+    </div>
+  </div>
+
+  <!-- PRUEBA FINAL 2 -->
+  <div class="prueba css">
+    <strong>🧩 PRUEBA FINAL 2 – ESTILO PERDIDO (CSS)</strong>
+    <pre>
+.container {
+  width: 100%
+  background-color: black;
+  color white;
+}
+    </pre>
+    <div class="pregunta">
+      ¿Cuántos errores CSS hay en este bloque?
+    </div>
+  </div>
+
+  <!-- PRUEBA FINAL 3 -->
+  <div class="prueba js">
+    <strong>🧩 PRUEBA FINAL 3 – LÓGICA FALLIDA (JavaScript)</strong>
+    <pre>
+function acceso(permitido) {
+  if (permitido === true) {
+    console.log("Acceso concedido");
+  } else {
+    console.log("Acceso denegado")
+}
+    </pre>
+    <div class="pregunta">
+      ¿Cuántos errores contiene esta función?
+    </div>
+  </div>
+
+  <!-- PRUEBA FINAL 4 -->
+  <div class="prueba api">
+    <strong>🧩 PRUEBA FINAL 4 – RUTA INACTIVA (Express)</strong>
+    <pre>
+const express = require("express");
+const app = express;
+
+app.get("/", (req, res) => {
+  res.send("Sistema activo");
+});
+    </pre>
+    <div class="pregunta">
+      ¿Cuántos errores impiden que el servidor funcione correctamente?
+    </div>
+  </div>
+
+  <!-- PRUEBA FINAL 5 -->
+  <div class="prueba flow">
+    <strong>🧩 PRUEBA FINAL 5 – FLUJO COMPLETO</strong>
+    <pre>
+El servidor procesa la petición
+El navegador muestra el resultado
+El usuario realiza una acción
+JavaScript maneja el evento
+    </pre>
+    <div class="pregunta">
+      ¿En qué posición va el paso
+      <em>“JavaScript maneja el evento”</em>?
+    </div>
+  </div>
+
+  <!-- CANDADO FINAL -->
+  <div class="candado">
+    <h3>🔐 Candado Final</h3>
+    <p>Introduce el código correcto para completar el Escape Room</p>
+
+    <iframe
+      src="https://es.lockee.fr/o/Jumh4X5d"
+      height="500"
+      width="350"
+      frameborder="0">
+    </iframe>
+  </div>
+
+</div>
+
+</body>
+</html>

@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<title>Sala 3 – CSS3</title>
+
+<style>
+  body {
+    margin: 0;
+    height: 100vh;
+    background: radial-gradient(circle, #7c2d12, #000);
+    font-family: Arial, sans-serif;
+    color: #ffedd5;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+  }
+
+  .sala {
+    background: #7c2d12;
+    border: 2px solid #fb923c;
+    border-radius: 12px;
+    padding: 30px;
+    width: 580px;
+    box-shadow: 0 0 25px #000;
+    overflow-y: auto;
+    max-height: 95vh;
+  }
+
+  h1 {
+    text-align: center;
+    color: #fb923c;
+    margin-bottom: 5px;
+  }
+
+  h2 {
+    text-align: center;
+    font-weight: normal;
+    font-size: 1em;
+    color: #fed7aa;
+    margin-bottom: 20px;
+  }
+
+  .objetivo {
+    background: #431407;
+    border-left: 4px solid #fb923c;
+    padding: 10px;
+    margin-bottom: 20px;
+    font-size: 0.95em;
+  }
+
+  .prueba {
+    margin-bottom: 20px;
+    padding: 15px;
+    border: 1px solid #f97316;
+    border-radius: 8px;
+    background: #431407;
+  }
+
+  .prueba strong {
+    color: #fdba74;
+  }
+
+  pre {
+    background: #020617;
+    padding: 10px;
+    border-radius: 6px;
+    color: #fdba74;
+    overflow-x: auto;
+    margin-top: 10px;
+  }
+
+  .pregunta {
+    margin-top: 10px;
+    font-weight: bold;
+  }
+
+  .candado {
+    margin-top: 30px;
+    text-align: center;
+  }
+
+  .candado h3 {
+    color: #fb923c;
+    margin-bottom: 10px;
+  }
+</style>
+</head>
+
+<body>
+
+<div class="sala">
+
+  <h1>🎨 SALA 3 – CSS3</h1>
+  <h2>🧩 El Arte del Estilo</h2>
+
+  <div class="objetivo">
+    <strong>🎯 Objetivo:</strong><br>
+    Comprender selectores, propiedades CSS, modelo de caja,
+    layout y diseño responsive básico.
+  </div>
+
+  <!-- PRUEBA 3.1 -->
+  <div class="prueba">
+    <strong>Prueba 3.1 – Selectores CSS</strong>
+    <pre>
+#menu .item > a:hover
+    </pre>
+    <div class="pregunta">
+      ¿Cuántos selectores diferentes aparecen en esta regla?
+    </div>
+  </div>
+
+  <!-- PRUEBA 3.2 -->
+  <div class="prueba">
+    <strong>Prueba 3.2 – Errores de Estilo</strong>
+    <pre>
+body {
+  color red;
+  font-size: 16;
+}
+    </pre>
+    <div class="pregunta">
+      ¿Cuántos errores CSS contiene este bloque?
+    </div>
+  </div>
+
+  <!-- PRUEBA 3.3 -->
+  <div class="prueba">
+    <strong>Prueba 3.3 – Modelo de Caja</strong>
+    <pre>
+?
+    </pre>
+    <div class="pregunta">
+      ¿Cuántas partes componen el modelo de caja de CSS?
+    </div>
+  </div>
+
+  <!-- PRUEBA 3.4 -->
+  <div class="prueba">
+    <strong>Prueba 3.4 – Flexbox</strong>
+    <pre>
+justify-content
+    </pre>
+    <div class="pregunta">
+      ¿Cuántos valores principales puede tomar esta propiedad?
+    </div>
+  </div>
+
+  <!-- PRUEBA 3.5 -->
+  <div class="prueba">
+    <strong>Prueba 3.5 – Media Queries</strong>
+    <pre>
+@media (max-width: 768px) {
+  body {
+    background: black;
+  }
+}
+    </pre>
+    <div class="pregunta">
+      ¿A qué tipo de dispositivo suele estar orientada esta media query?<br>
+      Escritorio · Tablet · Móvil<br><br>
+      👉 Escribe la <strong>posición correcta</strong>.
+    </div>
+  </div>
+
+  <!-- CANDADO -->
+  <div class="candado">
+    <h3>🔐 Candado Sala 3</h3>
+    <p>Introduce el código correcto para continuar</p>
+
+    <iframe
+      src="https://es.lockee.fr/o/iivChDh2"
+      height="500"
+      width="350"
+      frameborder="0">
+    </iframe>
+  </div>
+
+</div>
+
+</body>
+</html>
+
